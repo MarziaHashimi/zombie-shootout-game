@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Zombie Street Shootout — Weapons Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto+Mono&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="favicon (13).ico">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      font-family: 'Roboto Mono', monospace;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 2.5rem;
+      color: #f94f4f;
+      text-shadow: 2px 2px 8px #000;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    pre {
+      background: #011523;
+      border-left: 5px solid #f94f4f;
+      padding: 20px;
+      width: 90%;
+      max-width: 700px;
+      border-radius: 10px;
+      font-size: 1rem;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+      transition: all 0.3s ease-in-out;
+      overflow-y: auto;
+      max-height: 300px;
+    }
+
+    pre:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.4);
+    }
+
+    .champion-banner {
+      margin-top: 30px;
+      background: linear-gradient(to right, #ff512f, #dd2476);
+      padding: 15px 30px;
+      border-radius: 12px;
+      font-size: 1.3rem;
+      font-weight: bold;
+      box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+      text-shadow: 1px 1px 5px #000;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Zombie Street Shootout — Weapons Edition</h1>
+  <pre id="gameLog">Game starting...</pre>
+  <script src="zombieGame.js"></script>
+
+</body>
+</html>
